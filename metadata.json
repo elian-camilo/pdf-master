@@ -1,0 +1,6 @@
+{
+  "name": "PDF Master",
+  "description": "Multi-screen PDF tool application with smooth routing and transitions using Tailwind CSS and Framer Motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
